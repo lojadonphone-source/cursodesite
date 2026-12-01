@@ -49,16 +49,14 @@ export function Hero() {
               delay={80}
               className="mt-6 font-display text-[2rem] font-extrabold uppercase leading-[1.08] tracking-tight text-mist-100 sm:text-[2.75rem] lg:text-[3rem] xl:text-[3.25rem]"
             >
-              Crie <span className="grad-text-sky">sites profissionais</span> com{" "}
-              <span className="grad-text-violet">inteligência artificial</span>, mesmo{" "}
-              <span className="underline decoration-electric-400/70 decoration-[3px] underline-offset-[7px]">
-                sem saber programar
-              </span>
+              Aprenda a criar <span className="grad-text-sky">sites com IA</span> e{" "}
+              <span className="grad-text-violet">venda para o comércio da sua cidade</span>
             </Reveal>
 
             <Reveal as="p" delay={160} className="mt-6 max-w-xl text-base leading-relaxed text-mist-300 sm:text-lg">
-              Aprenda do zero, utilizando ferramentas de IA para criar sites modernos, completos e profissionais para
-              seu negócio, seus projetos ou até mesmo para oferecer como serviço.
+              Empresas pagam <strong className="font-semibold text-mist-100">até R$ 2.000</strong> por um site
+              profissional. Com este curso, você aprende a criar, publicar e oferecer esse serviço, sem saber
+              programar.
             </Reveal>
 
             <Reveal delay={240} className="mt-8">
