@@ -14,7 +14,7 @@ export type Variation = "original" | "vice";
 export const ACTIVE_VARIATION: Variation = "vice";
 
 /** Link do checkout (Hotmart). Todos os botões de compra apontam para cá. */
-export const CHECKOUT_URL = "https://pay.hotmart.com/Y104308911E?off=8eyi06pt";
+export const CHECKOUT_URL = "https://pay.hotmart.com/Y104308911E?off=8eyi06pt&checkoutMode=10";
 
 /** Link do WhatsApp de atendimento (abre a conversa com mensagem pré-preenchida). */
 export const WHATSAPP_URL =
