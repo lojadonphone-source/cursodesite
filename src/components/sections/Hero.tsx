@@ -1,6 +1,6 @@
 import { ArrowRight, CreditCard, Globe, ShieldCheck } from "lucide-react";
-import { PRICING } from "@/config";
-import { CtaButton } from "@/components/ui/Buttons";
+import { CHECKOUT_URL, PRICING } from "@/config";
+import { BuyButton } from "@/components/ui/Buttons";
 import { CheckBullet, Eyebrow } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { HeroVisual } from "@/components/sections/HeroVisual";
@@ -60,9 +60,9 @@ export function Hero() {
             </Reveal>
 
             <Reveal delay={240} className="mt-8">
-              <CtaButton href="#oferta" size="xl" className="w-full max-w-xl">
+              <BuyButton size="xl" className="w-full max-w-xl">
                 Quero aprender a criar sites com IA
-              </CtaButton>
+              </BuyButton>
               <ul className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-mist-300 lg:justify-start">
                 {MICRO.map(({ icon: Icon, text }) => (
                   <li key={text} className="flex items-center gap-2">
@@ -76,7 +76,7 @@ export function Hero() {
             {/* Preço de Black Friday */}
             <Reveal delay={300} className="mt-6">
               <a
-                href="#oferta"
+                href={CHECKOUT_URL}
                 className="group flex items-center gap-3 rounded-2xl border border-amber-300/25 bg-amber-400/[0.06] p-3 transition-colors duration-200 hover:border-amber-300/50 hover:bg-amber-400/10"
               >
                 <span className="shrink-0 rounded-lg bg-linear-to-b from-amber-300 to-amber-500 px-2.5 py-1.5 font-display text-xs font-extrabold uppercase tracking-wider text-ink-950">

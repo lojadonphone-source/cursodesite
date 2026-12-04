@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import heroImg from "@/assets/vice/hero.jpg";
-import { PRICING } from "@/config";
+import { CHECKOUT_URL, PRICING } from "@/config";
 import { HERO_BENEFITS, TRUST_MICRO } from "@/content";
 import { Reveal } from "@/components/ui/Reveal";
 import { Flash, Palm, Sticker, ViceBuyButton } from "@/components/vice/ui";
@@ -79,7 +79,7 @@ export function Hero() {
             </Reveal>
 
             <Reveal delay={240} className="mt-8">
-              <ViceBuyButton href="#oferta" size="xl" className="w-full max-w-xl">
+              <ViceBuyButton size="xl" className="w-full max-w-xl">
                 Quero aprender a criar sites com IA
               </ViceBuyButton>
               <ul className="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-sm text-sand-300 lg:justify-start">
@@ -95,7 +95,7 @@ export function Hero() {
             {/* Preço de Black Friday */}
             <Reveal delay={300} className="mt-6">
               <a
-                href="#oferta"
+                href={CHECKOUT_URL}
                 className="group flex items-center gap-4 rounded-2xl border-2 border-sunset-300/40 bg-vice-900/85 p-3 pr-4 transition-colors duration-200 hover:border-sunset-300 hover:bg-vice-800/85"
               >
                 <span className="shrink-0 -rotate-3">

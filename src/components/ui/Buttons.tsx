@@ -35,10 +35,10 @@ export function BuyButton({ href = CHECKOUT_URL, ...rest }: BuyButtonProps) {
   return <CtaButton href={href} {...rest} />;
 }
 
-/** Botão de ação genérico. Por padrão rola até a seção de oferta. */
+/** Botão de ação genérico. Por padrão leva ao checkout configurado em src/config.ts. */
 export function CtaButton({
   children,
-  href = "#oferta",
+  href = CHECKOUT_URL,
   variant = "buy",
   size = "lg",
   arrow = true,
